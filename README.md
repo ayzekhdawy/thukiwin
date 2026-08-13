@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   ThukiWin
 </h1>
@@ -104,7 +106,7 @@ Most AI tools require accounts, API keys, or subscriptions that bill you per tok
 
 ### Step 1: Set Up Your AI Engine
 
-> **Default model:** ThukiWin ships with `gemini-3-flash-preview` by default. You can change the model at runtime via the `THUKI_SUPPORTED_AI_MODELS` environment variable; see [Configurations](docs/configurations.md).
+> **Default model:** ThukiWin ships with `llama3.2` by default. You can change the model at runtime via the `THUKI_SUPPORTED_AI_MODELS` environment variable; see [Configurations](docs/configurations.md).
 
 1. **Install Ollama**
 
@@ -118,7 +120,7 @@ Most AI tools require accounts, API keys, or subscriptions that bill you per tok
 
    ```powershell
    # Chat model (required)
-   ollama pull gemini-3-flash-preview
+   ollama pull llama3.2
 
    # Vision model for agent mode (optional, needed for /do)
    ollama pull llama3.2-vision
@@ -246,7 +248,7 @@ ThukiWin's `/do` command (or natural language like "open notepad") lets the AI a
 - **Learning mode:** first 3 actions per session require your confirmation, then auto-execute; dangerous actions (opening apps) always require confirmation
 - The agent uses a vision model to see your screen before each action — it adapts to what it finds, not a fixed script
 
-**Vision model requirement:** Agent mode requires a vision-capable model (e.g. `llama3.2-vision`). The default chat model (`gemini-3-flash-preview`) handles text conversations. Set the vision model in your environment or let ThukiWin auto-detect it.
+**Vision model requirement:** Agent mode requires a vision-capable model (e.g. `llama3.2-vision`). The default chat model (`llama3.2`) handles text conversations. Set the vision model in your environment or let ThukiWin auto-detect it.
 
 ### Minibar Mode
 
